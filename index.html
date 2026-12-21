@@ -1,14 +1,858 @@
-<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Ismail Ayatullah Nasirudeen | Sociology</title>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ismail Ayatullah Nasirudeen | University of Alberta</title>
+<meta name="description" content="Official academic website of Ismail Ayatullah Nasirudeen, PhD student in Sociology at the University of Alberta.">
 <style>
-*{box-sizing:border-box}body{margin:auto;width:88%;max-width:1190px;background:#faf7ef;color:#143f38;font:17px/1.6 Arial}header,footer,nav,section{display:flex;align-items:center;justify-content:space-between;gap:2em}header,footer{padding:22px 0}header,section,details{border-bottom:1px solid #bdc7b9}a{color:inherit;text-decoration:none}nav,footer{font-size:15px}a:hover,summary:hover{color:#ae4624}b{font: bold 27px Georgia;letter-spacing:-2px}section{padding:65px 0}article{max-width:625px}small{font:bold 12px Arial;letter-spacing:2px;color:#a54326}h1,h2,summary{font:normal clamp(48px,6.3vw,91px)/1.01 Georgia;letter-spacing:-.05em;margin:24px 0}em{color:#a54326}p{max-width:545px}svg{width:39%;flex:none}.btn{display:inline-block;background:#143f38;color:white;padding:12px 22px;border-radius:40px;margin-top:15px;font-size:15px}.btn:hover{background:#a54326;color:white}h2{font-size:47px;margin:0}section+section{align-items:flex-start}aside{width:61%}summary{font-size:clamp(23px,2.3vw,34px);letter-spacing:-.025em;cursor:pointer;display:flex;justify-content:space-between;gap:15px;line-height:1.2}summary:after{content:'+'}details[open] summary:after{content:'−'}details:first-child summary{margin-top:6px}details:last-child{border:0}h3{font:26px Georgia;margin:6px 0}p+h3{margin-top:35px}
-@media(max-width:760px){section{display:block;padding:35px 0}nav{gap:16px;font-size:14px}svg{width:100%;margin-top:36px;max-height:360px}aside{width:100%;margin-top:32px}footer{font-size:12px}h2{font-size:38px}h1{font-size:10.5vw}}
+:root{
+--green:#00543c;
+--deep:#003d2d;
+--light:#f2f8f5;
+--silver:#c9d9d2;
+--white:#ffffff;
+--text:#263d35;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{
+font-family:Arial,Helvetica,sans-serif;
+line-height:1.8;
+color:var(--text);
+background:white;
+font-size:16px;
+}
+a{color:var(--green);text-decoration:none}
+a:hover{text-decoration:underline}
+.container{width:88%;max-width:1160px;margin:auto}
+header{
+background:white;
+position:sticky;
+top:0;
+z-index:100;
+border-bottom:1px solid #dce8e2;
+}
+.navbar{
+display:flex;
+align-items:center;
+justify-content:space-between;
+min-height:82px;
+gap:20px;
+}
+.logo{
+font-family:Georgia,serif;
+font-size:27px;
+font-weight:bold;
+color:var(--green);
+display:flex;
+align-items:center;
+gap:12px;
+}
+.symbol{
+font-size:37px;
+font-weight:normal;
+}
+nav{
+display:flex;
+align-items:center;
+gap:25px;
+flex-wrap:wrap;
+}
+nav a{
+font-size:14px;
+font-weight:600;
+color:var(--deep);
+}
+nav a:hover{color:#00875b}
+.hero{
+background:linear-gradient(115deg,#003c2c,#006044);
+color:white;
+position:relative;
+overflow:hidden;
+}
+.pattern{
+position:absolute;
+inset:0;
+width:100%;
+height:100%;
+opacity:.09;
+pointer-events:none;
+}
+.hero-inner{
+display:grid;
+grid-template-columns:1.5fr 1fr;
+align-items:center;
+gap:70px;
+padding:90px 0;
+position:relative;
+}
+.label{
+font-size:12px;
+letter-spacing:2.5px;
+text-transform:uppercase;
+font-weight:bold;
+color:var(--green);
+margin-bottom:16px;
+}
+.hero .label{color:#c4e4d6}
+h1,h2,h3{
+font-family:Georgia,'Times New Roman',serif;
+font-weight:normal;
+line-height:1.2;
+}
+h1{
+font-size:clamp(46px,5.5vw,76px);
+letter-spacing:-2px;
+color:white;
+margin-bottom:20px;
+}
+.hero p{
+font-size:17px;
+color:#edf7f1;
+margin-bottom:15px;
+max-width:610px;
+}
+.role{
+font-size:20px!important;
+font-family:Georgia,serif;
+color:white!important;
+}
+.photo{
+width:100%;
+max-width:350px;
+margin:auto;
+border-radius:180px 180px 12px 12px;
+padding:10px;
+border:1px solid #b9d9cc;
+}
+.photo img{
+width:100%;
+aspect-ratio:4/5;
+object-fit:cover;
+object-position:center 25%;
+display:block;
+border-radius:170px 170px 6px 6px;
+}
+.buttons{
+display:flex;
+gap:15px;
+flex-wrap:wrap;
+margin-top:30px;
+}
+.btn{
+padding:12px 22px;
+border-radius:5px;
+font-size:14px;
+font-weight:bold;
+display:inline-block;
+background:white;
+color:var(--deep);
+border:1px solid white;
+cursor:pointer;
+font-family:Arial,sans-serif;
+}
+.btn:hover{
+background:#dcefe6;
+text-decoration:none;
+}
+.outline{
+background:transparent;
+color:white;
+}
+.outline:hover{color:var(--deep)}
+.social-bar{
+background:var(--light);
+border-bottom:1px solid #dce8e2;
+}
+.social{
+display:flex;
+justify-content:center;
+gap:35px;
+flex-wrap:wrap;
+padding:21px 0;
+}
+.social a{
+font-weight:600;
+font-size:14px;
+}
+section{padding:75px 0}
+.light{background:var(--light)}
+.layout{
+display:grid;
+grid-template-columns:29% 1fr;
+gap:7%;
+}
+h2{
+font-size:40px;
+color:var(--deep);
+letter-spacing:-1px;
+margin-bottom:20px;
+}
+h3{
+font-size:25px;
+color:var(--deep);
+margin-bottom:12px;
+}
+p{margin-bottom:17px}
+.rule{
+width:55px;
+height:3px;
+background:var(--green);
+margin-top:20px;
+}
+.entry{
+padding:24px 0;
+border-bottom:1px solid #d6e3dc;
+}
+.entry:first-child{padding-top:0}
+.entry:last-child{border-bottom:none}
+.year{
+font-size:13px;
+font-weight:bold;
+letter-spacing:1px;
+color:var(--green);
+margin-bottom:7px;
+}
+.interests{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:18px;
+margin-top:28px;
+}
+.card{
+background:white;
+border:1px solid #dae8e0;
+padding:23px;
+border-radius:7px;
+border-top:3px solid var(--green);
+}
+.card h3{font-size:21px}
+.card p{font-size:15px;margin-bottom:0}
+.publication{
+padding:22px 0;
+border-bottom:1px solid #dae5df;
+}
+.publication h3{font-size:21px}
+.publication p{
+margin:5px 0;
+font-size:15px;
+}
+.publication a{font-weight:600}
+.search{
+width:100%;
+padding:15px;
+border:1px solid #b9cec3;
+background:white;
+border-radius:5px;
+font-size:15px;
+margin-bottom:15px;
+color:var(--deep);
+}
+details{
+border-bottom:1px solid #d2e1d8;
+padding:15px 0;
+}
+summary{
+cursor:pointer;
+font-weight:bold;
+color:var(--green);
+}
+ul{padding-left:22px}
+li{margin-bottom:12px}
+details ul{margin-top:16px}
+.award{
+display:flex;
+gap:22px;
+padding:17px 0;
+border-bottom:1px solid #d4e2da;
+}
+.award strong{
+min-width:90px;
+color:var(--green);
+}
+footer{
+background:var(--deep);
+color:#e1efe8;
+padding:65px 0 25px;
+}
+footer h2,footer h3,footer a{color:white}
+footer .label{color:#badbca}
+.footer-links{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+margin-top:18px;
+}
+.copyright{
+border-top:1px solid #477563;
+margin-top:40px;
+padding-top:22px;
+display:flex;
+justify-content:space-between;
+gap:15px;
+flex-wrap:wrap;
+font-size:13px;
+}
+@media(max-width:900px){
+.navbar{flex-direction:column;padding:15px 0;gap:7px}
+nav{justify-content:center;gap:10px 18px}
+.hero-inner{gap:35px;padding:65px 0}
+.layout{grid-template-columns:1fr;gap:25px}
+.social{gap:15px 25px}
+section{padding:55px 0}
+}
+@media(max-width:650px){
+header{position:relative}
+.hero-inner{
+display:flex;
+flex-direction:column-reverse;
+padding:45px 0;
+gap:35px;
+}
+.photo{max-width:220px}
+h1{font-size:45px}
+h2{font-size:34px}
+.hero p{font-size:16px}
+.interests{grid-template-columns:1fr}
+nav a{font-size:13px}
+.award{flex-direction:column;gap:5px}
+.social{gap:12px 20px}
+.container{width:89%}
+}
+@media print{
+header,.buttons,.pattern,.social-bar,.search,
+.photo,.copyright,.rule{display:none}
+body{font-size:11pt;color:black}
+.hero,footer,.light{background:white!important;color:black}
+.hero p,.hero h1,.hero .label,.role,
+footer h2,footer a,footer .label{color:black!important}
+.hero-inner,.layout,.interests{display:block}
+section,.hero-inner,footer{padding:15px 0}
+h1{font-size:30pt}
+h2{font-size:21pt}
+h3{font-size:14pt}
+.entry,.publication,.award,.card{break-inside:avoid}
+.card{padding:8px;border:none}
+.article{display:block!important}
+}
 </style>
-<header id="top"><a href="#top"><b>IAN.</b></a><nav><a href="#about">About</a><a href="#research">Research</a><a href="#writing">Writing</a></nav></header>
-<main><section id="about"><article><small>SOCIOLOGY &nbsp; / &nbsp; LAW AND SOCIETY</small><h1>Ismail Ayatullah<br><em>Nasirudeen</em></h1><p>I’m a PhD student in sociology. I study how people experience policing, how inequality shapes access to justice, and why communities come together to demand change.</p><a class="btn" href="#research">Explore my research　↓</a></article>
-<svg viewBox="0 0 460 475" aria-hidden="true"><defs><clipPath id="arch"><path d="M0 475V230a230 230 0 0 1 460 0V475Z"/></clipPath><pattern id="lines" width="12" height="12" patternUnits="userSpaceOnUse"><path stroke="#faf7ef" d="M3 0V12"/></pattern></defs><g clip-path="url(#arch)"><path fill="#e6dbc2" d="M0 0H460V475H0Z"/><circle cx="282" cy="142" r="86" fill="#cf572f"/><path fill="#789c8a" d="M0 300L460 154V475H0Z"/><path fill="#123e37" d="M0 90L232 203V475H0Z"/><path fill="url(#lines)" d="M0 105L218 211V475H0Z"/><path fill="#f6ebd3" d="M232 203L460 112V146L232 237Z M248 249L286 234V475H248Z M316 222L360 204V475H316Z M392 191L448 169V475H392Z"/><path fill="#b64623" d="M0 475V432H62V405H124V378H186V351H248V324H310V297H372V270H460V475Z"/><path fill="#133e37" d="M0 475L460 324V475Z"/></g></svg></section>
-<section id="research"><h2>Research interests</h2><aside>
-<details open><summary>Criminology and criminal justice</summary><p>When do police use force, and how do those encounters shape young people’s trust in the justice system?</p></details>
-<details><summary>Race, ethnicity and religion</summary><p>How do anti-Black racism and Islamophobia intersect in the everyday experiences of Black Muslims?</p></details>
-<details><summary>Social movements and activism</summary><p>What brings people together after an injustice, and how do they sustain collective action once public attention fades?</p></details></aside></section>
-<section id="writing"><h2>Selected writing</h2><aside><h3>Comparative criminal justice systems</h3><p>In this book chapter, I compare how different countries organize policing, courts and corrections. I ask what Nigeria can learn from those experiences and which reforms would work in local communities.</p><h3>State violence and the Boko Haram insurgency</h3><p>In this manuscript, I examine how the Nigerian state’s response to Boko Haram in July 2009 shaped the movement’s transformation and the persistence of the insurgency.</p></aside></section></main>
-<footer>Ismail Ayatullah Nasirudeen<a href="#top">Back to top ↑</a></footer></html>
+</head>
+<body>
+
+<header id="top">
+<div class="container navbar">
+<a class="logo" href="#top">
+<span class="symbol">۞</span> IAN
+</a>
+<nav>
+<a href="#about">About</a>
+<a href="#research">Research</a>
+<a href="#publications">Publications</a>
+<a href="#education">Education</a>
+<a href="#teaching">Teaching</a>
+<a href="#awards">Awards</a>
+<a href="#contact">Contact</a>
+</nav>
+</div>
+</header>
+
+<main>
+
+<div class="hero">
+<svg class="pattern" aria-hidden="true">
+<defs>
+<pattern id="islamic" width="110" height="110"
+patternUnits="userSpaceOnUse">
+<g fill="none" stroke="#ffffff" stroke-width="1">
+<path d="M55 0L71 39 110 55 71 71
+55 110 39 71 0 55 39 39Z"/>
+<path d="M0 0L39 16 55 55 71 16
+110 0 94 39 55 55 94 71 110 110
+71 94 55 55 39 94 0 110 16 71
+55 55 16 39Z"/>
+<path d="M0 55L55 0 110 55 55 110Z"/>
+</g>
+</pattern>
+</defs>
+<rect width="100%" height="100%" fill="url(#islamic)"/>
+</svg>
+
+<div class="container hero-inner">
+<div>
+<div class="label">University of Alberta · Canada</div>
+
+<h1>Ismail Ayatullah<br>Nasirudeen</h1>
+
+<p class="role">PhD Student in Sociology</p>
+
+<p>
+My research is guided by a commitment to justice,
+human flourishing and societal transformation.
+I study the relationships between power, inequality,
+law and collective action, with particular attention
+to the experiences of marginalized communities.
+</p>
+
+<p>
+My current doctoral research examines intersectional
+identities, protest policing and digital organizing
+in pro-Palestinian student activism in Canada.
+</p>
+
+<div class="buttons">
+<a class="btn" href="#publications">View Publications →</a>
+<button class="btn outline" onclick="printCV()">Print / Save CV</button>
+<a class="btn outline" href="#contact">Contact Me</a>
+</div>
+</div>
+
+<div class="photo">
+<img
+src="https://www.ualberta.ca/en/sociology/media-library/people/grad-2026/nasirudeen-ismail-photo.jpg"
+alt="Ismail Ayatullah Nasirudeen"
+referrerpolicy="no-referrer">
+</div>
+
+</div>
+</div>
+
+<div class="social-bar">
+<div class="container social">
+<a href="https://scholar.google.com/citations?user=xUJy1DUAAAAJ" target="_blank">Google Scholar ↗</a>
+<a href="https://orcid.org/0000-0003-2806-7816" target="_blank">ORCID ↗</a>
+<a href="https://www.researchgate.net/profile/Ismail-Nasirudeen-2" target="_blank">ResearchGate ↗</a>
+<a href="https://www.linkedin.com/in/ismail-nasirudeen" target="_blank">LinkedIn ↗</a>
+<a href="https://www.ualberta.ca/en/sociology/people/graduate-students.html" target="_blank">University Profile ↗</a>
+</div>
+</div>
+
+<section id="about">
+<div class="container layout">
+<div>
+<div class="label">Biography</div>
+<h2>About Me</h2>
+<div class="rule"></div>
+</div>
+<div>
+<p>
+I am a doctoral student in the Department of Sociology
+at the University of Alberta, Canada, and a recipient
+of the Canada Graduate Research Scholarship–Doctoral
+(CGRS-D), funded by the Social Sciences and Humanities
+Research Council of Canada.
+</p>
+<p>
+I hold a master's degree in Sociology from the University
+of Alberta and a first-class bachelor's degree in
+Criminology and Security Studies from the University
+of Ilorin, Nigeria, where I graduated at the top of my class.
+</p>
+<p>
+My academic interests reflect a broader concern with how
+social institutions shape people's everyday experiences,
+how inequalities are produced and sustained, and how
+individuals and communities mobilize to challenge injustice.
+</p>
+<p>
+Ultimately, I am interested in how scholarship can
+contribute to the betterment of society and improve
+the conditions under which people live.
+</p>
+</div>
+</div>
+</section>
+
+<section id="research" class="light">
+<div class="container layout">
+<div>
+<div class="label">Scholarship</div>
+<h2>Research</h2>
+<div class="rule"></div>
+</div>
+<div>
+
+<div class="entry">
+<div class="year">DOCTORAL DISSERTATION · ONGOING</div>
+<h3>Mobilizing Justice and Solidarity</h3>
+<p>
+Intersectional Identities, Protest Policing, and Digital
+Organizing in Pro-Palestinian Student Activism in Canada.
+</p>
+<p><strong>Supervisor:</strong> Professor Temitope Oriola</p>
+</div>
+
+<div class="entry">
+<div class="year">MASTER'S THESIS · 2025</div>
+<h3>Race and Policing</h3>
+<p>
+Police Use of Force against Black People in Alberta.
+</p>
+<a href="https://ualberta.scholaris.ca/server/api/core/bitstreams/c352eba8-d696-4da2-ad7f-7ccb499d00a5/content"
+target="_blank">Read my master's thesis ↗</a>
+</div>
+
+<div class="interests">
+
+<div class="card">
+<h3>Social and Political Theory</h3>
+<p>Power, morality, ethics and theories of justice.</p>
+</div>
+
+<div class="card">
+<h3>Law and Society</h3>
+<p>Social control, legal pluralism, human rights and law reform.</p>
+</div>
+
+<div class="card">
+<h3>Criminology and Criminal Justice</h3>
+<p>Policing, use of force and youth justice.</p>
+</div>
+
+<div class="card">
+<h3>Social Stratification and Inequality</h3>
+<p>Race, religion, ethnicity, class and intersectionality.</p>
+</div>
+
+<div class="card">
+<h3>Social Movements and Activism</h3>
+<p>Protest, resistance and collective mobilization.</p>
+</div>
+
+</div>
+</div>
+</div>
+</section>
+
+<section id="publications">
+<div class="container layout">
+<div>
+<div class="label">Academic contributions</div>
+<h2>Publications</h2>
+<div class="rule"></div>
+<br>
+<a href="https://scholar.google.com/citations?user=xUJy1DUAAAAJ"
+target="_blank">Google Scholar Profile ↗</a>
+</div>
+<div>
+
+<input class="search" id="search"
+placeholder="Search publications by title, author or year..."
+aria-label="Search publications"
+oninput="searchPublications()">
+
+<div class="publication article">
+<div class="year">2025</div>
+<h3>‘I offered what I have for what I want’: A study of transactional hook-up practices by young females in Nigeria</h3>
+<p>Ayodele, A., Isiaka, M., &amp; Nasirudeen, I. A.</p>
+<p><em>Sexuality &amp; Culture</em></p>
+<a href="https://doi.org/10.1007/s12119-025-10422-4">Read article ↗</a>
+</div>
+
+<div class="publication article">
+<div class="year">2025</div>
+<h3>The adoption of restorative justice models in criminal justice system: Decongesting backlogs in conventional court system in Nigeria</h3>
+<p>Isiaka, M., Nasirudeen, I. A., Yusuf, T. A., Ayodele, A., &amp; Sheu, W. B.</p>
+<p><em>Contemporary Justice Review</em></p>
+<a href="https://doi.org/10.1080/10282580.2025.2536290">Read article ↗</a>
+</div>
+
+<div class="publication article">
+<div class="year">2025 · BOOK CHAPTER</div>
+<h3>Trends: A consideration of crime and COVID-19</h3>
+<p>Ibrahim, R. B., &amp; Nasirudeen, I. A.</p>
+<p><em>Crime, Corrections, and the COVID-19 Pandemic</em></p>
+<p>Southern Illinois University Press, pp. 15–29.</p>
+</div>
+
+<div class="publication article">
+<div class="year">2024</div>
+<h3>Biopower and necropolitics in the Israel-Palestine conflict: A critical analysis</h3>
+<p>Nasirudeen, I. A., Yusuf, T. A., &amp; Isiaka, M.</p>
+<p><em>Ilorin Journal of Criminology and Security Studies</em></p>
+<a href="https://fssunilorinedu.org/ijcss/volume1_number2_2024.php">Read article ↗</a>
+</div>
+
+<div class="publication article">
+<div class="year">2024</div>
+<h3>Public perception on the motivations and implications of the use and exploitation of teenagers as street hawkers in Nigeria</h3>
+<p>Yusuf, T. A., &amp; Nasirudeen, I. A.</p>
+<p><em>The African Review</em></p>
+<a href="https://doi.org/10.1163/1821889x-bja10142">Read article ↗</a>
+</div>
+
+<div class="publication article">
+<div class="year">2024</div>
+<h3>Trends and prevalence of civil aviation crimes: A study of Nigerian international airports</h3>
+<p>Isiaka, M., Mustapha, I. A., Moshood, I., Nasirudeen, I. A., &amp; Sheu, W. B.</p>
+<p><em>Journal of Contemporary Social Sciences and Humanities</em></p>
+<a href="https://jcsh.rsu.ac.th/volume/11/number/2/article/247">Read article ↗</a>
+</div>
+
+<div class="publication article">
+<div class="year">2023</div>
+<h3>Street hawking and the exploitation of teenager street hawkers in Ilorin metropolis, Kwara State</h3>
+<p>Nasirudeen, I. A.</p>
+<p><em>Ilorin Journal of Criminology and Security Studies</em></p>
+<a href="https://fssunilorinedu.org/ijcss/2023_volume_1_number_10.php">Read article ↗</a>
+</div>
+
+<div class="publication article">
+<div class="year">2023</div>
+<h3>Trend of ritual killings and the involvement of politicians and religious clerics as perpetrators in Ilorin city</h3>
+<p>Isiaka, M., Abdullahi, I. K., Zakariya, A. S., &amp; Nasirudeen, I. A.</p>
+<p><em>SN Social Sciences</em></p>
+<a href="https://doi.org/10.1007/s43545-023-00727-2">Read article ↗</a>
+</div>
+
+<div class="publication article">
+<div class="year">2023</div>
+<h3>The involvement of the Nigeria Police in curbing insurgency in Nigeria</h3>
+<p>Isiaka, M., Oladele, A., Nasirudeen, I. A., Abdulrahman, A., &amp; Hassan, A. K.</p>
+<p><em>Ilorin Journal of Criminology and Security Studies</em></p>
+<a href="https://fssunilorinedu.org/ijcss/2023_volume_1_number_8.php">Read article ↗</a>
+</div>
+
+<div class="publication article">
+<div class="year">2022</div>
+<h3>Transitional justice process: A study of the Truth and Dignity Commission in Tunisia</h3>
+<p>Ibrahim, R. B., &amp; Nasirudeen, I. A.</p>
+<p><em>International Journal of Humanities and Applied Social Science</em></p>
+<a href="https://doi.org/10.33642/ijhass.v7n2p1">Read article ↗</a>
+</div>
+
+<div class="publication article">
+<div class="year">2020</div>
+<h3>Juvenile delinquency: The role of bystanders and enablers</h3>
+<p>Ibrahim, R. B., Nasirudeen, I. A., &amp; Isiaka, M.</p>
+<p><em>International Journal of Scientific and Research Publications</em></p>
+<a href="https://doi.org/10.29322/IJSRP.10.06.2020.p102101">Read article ↗</a>
+</div>
+
+<div class="publication article">
+<div class="year">2018</div>
+<h3>Socio-economic and political factors as motivation for ritual killings in Ilorin-Nigeria</h3>
+<p>Isiaka, M., &amp; Nasirudeen, I. A.</p>
+<p><em>LAPAI International Journal of Management and Social Sciences</em></p>
+<a href="https://www.researchgate.net/publication/362265992">Read article ↗</a>
+</div>
+
+<div class="publication article">
+<div class="year">2018</div>
+<h3>Work, family and female career development in the Nigeria Police Force</h3>
+<p>Isiaka, M., Johnson, T. O., Muhammed, A. H., &amp; Nasirudeen, I. A.</p>
+<p><em>Journal of Research and Development in Arts &amp; Social Sciences</em></p>
+<a href="https://www.researchgate.net/publication/369455599">Read article ↗</a>
+</div>
+
+<div class="publication article">
+<div class="year">2018</div>
+<h3>Police Act, Regulations, and female career development in the Nigeria Police Force</h3>
+<p>Isiaka, M., Okunola, R. A., Salihu, H. A., Nasirudeen, I. A., &amp; Yusuf, T. A.</p>
+<p><em>FULafia Journal of Sociological Studies</em></p>
+<a href="https://www.researchgate.net/publication/369382738">Read article ↗</a>
+</div>
+
+<details>
+<summary>Manuscripts under review</summary>
+<ul>
+<li>Comparative criminal justice systems.</li>
+<li>Teenage street hawking and vulnerability to sexual abuse in Nigeria: The plight of girl hawkers.</li>
+<li>‘The Police work with them’: Police-complicity kidnapping, public trust, and the crisis of security governance in Nigeria. With Monsurat Isiaka.</li>
+<li>Negotiating patriarchy and empowerment in Dangal: Hegemonic masculinity, risk, and women in sport.</li>
+<li>Public opinion on protest policing in Canada: Who supports or opposes it and why?</li>
+<li>Boko Haram as politics: Nigerian state actions and the persistence of insurgency. With Temitope Oriola.</li>
+</ul>
+</details>
+
+</div>
+</div>
+</section>
+
+<section id="education" class="light">
+<div class="container layout">
+<div>
+<div class="label">Academic background</div>
+<h2>Education</h2>
+<div class="rule"></div>
+</div>
+<div>
+
+<div class="entry">
+<div class="year">2025 – PRESENT</div>
+<h3>PhD in Sociology</h3>
+<p>University of Alberta, Canada</p>
+<p>Supervisor: Professor Temitope Oriola</p>
+</div>
+
+<div class="entry">
+<div class="year">2023 – 2025</div>
+<h3>MA in Sociology</h3>
+<p>University of Alberta, Canada</p>
+</div>
+
+<div class="entry">
+<div class="year">2014 – 2018</div>
+<h3>BSc in Criminology and Security Studies</h3>
+<p>University of Ilorin, Nigeria</p>
+<p>First Class Honours · Best Graduating Student</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="teaching">
+<div class="container layout">
+<div>
+<div class="label">Academic experience</div>
+<h2>Teaching</h2>
+<div class="rule"></div>
+</div>
+<div>
+
+<div class="entry">
+<div class="year">UNIVERSITY OF ALBERTA</div>
+<h3>Graduate Teaching Assistant</h3>
+<p>Department of Sociology</p>
+
+<ul>
+<li><strong>SOC 377</strong> — Sociology of Youth, 2026</li>
+<li><strong>SOC 225</strong> — Criminology, 2026</li>
+<li><strong>SOC 100</strong> — Introductory Sociology, 2025</li>
+</ul>
+</div>
+
+<div class="entry">
+<h3>Academic and Community Leadership</h3>
+<ul>
+<li>President, Golden Key International Honour Society, University of Alberta.</li>
+<li>Vice President, Academics and Professional Development, Black Graduate Students’ Association.</li>
+<li>Events Coordinator, Sociology Graduate Students’ Association.</li>
+<li>Graduate Student Representative, GSA Appeals and Complaints Board.</li>
+</ul>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="awards" class="light">
+<div class="container layout">
+<div>
+<div class="label">Recognition</div>
+<h2>Selected Awards</h2>
+<div class="rule"></div>
+</div>
+<div>
+
+<div class="award">
+<strong>2026–2029</strong>
+<div>Canada Graduate Research Scholarship–Doctoral (CGRS-D), Social Sciences and Humanities Research Council of Canada.</div>
+</div>
+
+<div class="award">
+<strong>2026–2027</strong>
+<div>President’s Doctoral Prize of Distinction, University of Alberta.</div>
+</div>
+
+<div class="award">
+<strong>2026</strong>
+<div>Outstanding Graduating Sociology Student Award (MA), Canadian Sociological Association.</div>
+</div>
+
+<div class="award">
+<strong>2026</strong>
+<div>Best Graduate Student Paper Award, Criminology and Criminal Justice Research Cluster, Canadian Sociological Association.</div>
+</div>
+
+<div class="award">
+<strong>2026</strong>
+<div>Best Graduate Student Paper Award, Political Sociology and Social Movements Research Cluster, Canadian Sociological Association.</div>
+</div>
+
+<div class="award">
+<strong>2024–2026</strong>
+<div>Alberta Graduate Excellence Scholarship, Government of Alberta.</div>
+</div>
+
+<div class="award">
+<strong>2025</strong>
+<div>Best Paper Award, Annual Sociology and Criminology Research Celebration, University of Alberta.</div>
+</div>
+
+<div class="award">
+<strong>2017–2018</strong>
+<div>Best Graduating Student Award, Department of Criminology and Security Studies, University of Ilorin.</div>
+</div>
+
+</div>
+</div>
+</section>
+
+</main>
+
+<footer id="contact">
+<div class="container">
+<div class="layout">
+<div>
+<div class="label">Get in touch</div>
+<h2>Contact</h2>
+</div>
+
+<div>
+<h3>
+<a href="mailto:nasirude@ualberta.ca">
+nasirude@ualberta.ca
+</a>
+</h3>
+
+<p>
+Department of Sociology<br>
+University of Alberta<br>
+Edmonton, Alberta, Canada
+</p>
+
+<div class="footer-links">
+<a href="https://scholar.google.com/citations?user=xUJy1DUAAAAJ">Google Scholar ↗</a>
+<a href="https://orcid.org/0000-0003-2806-7816">ORCID ↗</a>
+<a href="https://www.researchgate.net/profile/Ismail-Nasirudeen-2">ResearchGate ↗</a>
+<a href="https://www.linkedin.com/in/ismail-nasirudeen">LinkedIn ↗</a>
+</div>
+</div>
+</div>
+
+<div class="copyright">
+<span>© <span id="currentYear"></span> Ismail Ayatullah Nasirudeen</span>
+<a href="#top">Back to top ↑</a>
+</div>
+</div>
+</footer>
+
+<script>
+function searchPublications(){
+const query=document.getElementById("search")
+.value.toLowerCase().trim();
+
+document.querySelectorAll(".article").forEach(
+function(article){
+article.style.display=
+article.textContent.toLowerCase().includes(query)
+?"block":"none";
+});
+}
+
+function printCV(){
+const sections=document.querySelectorAll("details");
+const states=Array.from(sections).map(s=>s.open);
+sections.forEach(s=>s.open=true);
+window.print();
+sections.forEach((s,i)=>s.open=states[i]);
+}
+
+document.getElementById("currentYear").textContent=
+new Date().getFullYear();
+</script>
+
+</body>
+</html>
