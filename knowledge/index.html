@@ -1505,6 +1505,40 @@ for(const item of all){
  item.id=({'legal pluralism':'law','algorithmic governance':'technology'})[item.key]||'term-'+item.key.replaceAll(' ','-');
  item.text=norm([item.title,...item.parts.map(x=>x[1])].flat(Infinity).join(' '));
 }
+const dictionaryAliases = {
+  "capabilities": "Capability approach",
+  "coloniality": "Coloniality of power",
+  "twail":
+    "Third World Approaches to International Law (TWAIL)",
+  "dependency": "Dependency theory",
+  "critical race theory":
+    "Critical Race Theory (CRT)",
+  "crt": "Critical Race Theory (CRT)",
+  "rational choice": "Rational choice theory",
+  "standpoint theory":
+    "Feminist standpoint theory",
+  "shapiro": "Scott J. Shapiro",
+  "scott shapiro": "Scott J. Shapiro",
+  "planning theory": "Planning theory of law",
+  "grundnorm": "Fundamental norm",
+  "interest theory": "Interest theory of rights",
+  "social bonds": "Social bond theory"
+};
+
+Object.entries(dictionaryAliases)
+.forEach(([alias, title]) => {
+
+  const target = entries.get(norm(title));
+
+  if (target && !entries.has(norm(alias))) {
+
+    entries.set(norm(alias), target);
+
+    target.text += " " + norm(alias);
+
+  }
+
+});
 function render(item){
  const d=el('details',list);d.id=item.id;
  el('summary',d,item.title);
