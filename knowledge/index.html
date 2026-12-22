@@ -1,0 +1,1253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+SkolaAyat Knowledge Hub | Ismail Ayatullah Nasirudeen
+</title>
+
+<meta name="description"
+content="Free educational resources in sociology,
+criminology, research methods, law, human rights,
+artificial intelligence and public service.">
+
+<link rel="canonical"
+href="https://ismailnasirudeen.github.io/knowledge/">
+
+<style>
+
+:root{
+--green:#00543C;
+--deep:#003D2B;
+--navy:#102C44;
+--gold:#D4AF63;
+--light:#F3F8F5;
+--ivory:#FAF9F5;
+--text:#263D35;
+--white:#FFFFFF;
+}
+
+*{
+box-sizing:border-box;
+margin:0;
+padding:0;
+}
+
+html{
+scroll-behavior:smooth;
+scroll-padding-top:30px;
+}
+
+body{
+font-family:Arial,Helvetica,sans-serif;
+background:var(--ivory);
+color:var(--text);
+font-size:16px;
+line-height:1.8;
+}
+
+.container{
+width:88%;
+max-width:1160px;
+margin:auto;
+}
+
+a{
+color:var(--green);
+text-decoration:none;
+}
+
+a:hover{
+text-decoration:underline;
+}
+
+header{
+background:white;
+border-bottom:1px solid #DDE5E1;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+min-height:85px;
+gap:20px;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:12px;
+font-family:Georgia,serif;
+font-size:27px;
+font-weight:bold;
+}
+
+nav{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+}
+
+nav a{
+font-size:14px;
+font-weight:bold;
+}
+
+.hero{
+background:linear-gradient(
+115deg,#003D2B,#102C44);
+color:white;
+text-align:center;
+padding:75px 0;
+border-bottom:4px solid var(--gold);
+}
+
+.bismillah{
+font-family:Georgia,serif;
+font-size:32px;
+color:var(--gold);
+margin-bottom:20px;
+}
+
+h1,h2,h3{
+font-family:Georgia,serif;
+font-weight:normal;
+line-height:1.25;
+}
+
+h1{
+font-size:clamp(40px,6vw,72px);
+letter-spacing:-1.5px;
+margin-bottom:20px;
+}
+
+h2{
+font-size:36px;
+color:var(--deep);
+margin-bottom:20px;
+}
+
+h3{
+font-size:24px;
+color:var(--navy);
+margin-bottom:12px;
+}
+
+.motto{
+font-family:Georgia,serif;
+font-size:22px;
+color:#F1D99F;
+margin-bottom:20px;
+}
+
+.hero p{
+max-width:750px;
+margin:15px auto;
+}
+
+section{
+padding:60px 0;
+}
+
+.intro{
+background:white;
+text-align:center;
+}
+
+.intro p{
+max-width:820px;
+margin:15px auto;
+font-size:18px;
+}
+
+.label{
+text-transform:uppercase;
+letter-spacing:2px;
+font-size:12px;
+font-weight:bold;
+color:var(--green);
+margin-bottom:12px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:24px;
+}
+
+.card{
+background:white;
+padding:27px;
+border:1px solid #DDE5E1;
+border-top:4px solid var(--green);
+border-radius:6px;
+display:flex;
+flex-direction:column;
+}
+
+.card p{
+font-size:15px;
+margin-bottom:18px;
+}
+
+.card a{
+font-weight:bold;
+margin-top:auto;
+}
+
+.number{
+font-family:Georgia,serif;
+font-size:30px;
+color:#8B692B;
+margin-bottom:12px;
+}
+
+.search{
+width:100%;
+padding:16px;
+font-size:16px;
+border:1px solid #C8D6CE;
+border-radius:6px;
+margin:20px 0 30px;
+}
+
+.dictionary{
+background:var(--light);
+}
+
+details{
+background:white;
+margin-bottom:12px;
+border:1px solid #D6E2DC;
+border-radius:5px;
+padding:20px;
+}
+
+summary{
+color:var(--deep);
+font-weight:bold;
+font-size:18px;
+cursor:pointer;
+}
+
+details p{
+margin-top:14px;
+}
+
+.quiz{
+background:white;
+padding:30px;
+border:1px solid #DDE5E1;
+border-radius:6px;
+}
+
+button{
+padding:12px 20px;
+background:var(--green);
+border:1px solid var(--green);
+border-radius:5px;
+color:white;
+cursor:pointer;
+font-size:15px;
+margin:6px 5px 6px 0;
+}
+
+button:hover{
+background:var(--navy);
+}
+
+button:disabled{
+opacity:.65;
+cursor:default;
+}
+
+#feedback{
+margin-top:15px;
+font-weight:bold;
+color:var(--deep);
+}
+
+#score{
+margin-top:15px;
+}
+
+footer{
+background:var(--deep);
+color:white;
+text-align:center;
+padding:40px 0;
+border-top:3px solid var(--gold);
+}
+
+footer a{
+color:#F1D99F;
+}
+
+footer p{
+margin:10px 0;
+font-size:14px;
+}
+
+[hidden]{
+display:none!important;
+}
+
+@media(max-width:900px){
+
+.grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+.navbar{
+flex-direction:column;
+padding:18px 0;
+}
+
+nav{
+justify-content:center;
+}
+
+}
+
+@media(max-width:600px){
+
+.grid{
+grid-template-columns:1fr;
+}
+
+.hero{
+padding:45px 0;
+}
+
+.container{
+width:90%;
+}
+
+h2{
+font-size:30px;
+}
+
+.motto{
+font-size:19px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header id="top">
+
+<div class="container navbar">
+
+<a class="logo" href="/">
+
+<svg width="46" height="46"
+viewBox="0 0 100 100"
+xmlns="http://www.w3.org/2000/svg">
+
+<path d="M55 5
+A45 45 0 1 0 95 55
+A37 37 0 1 1 55 5Z"
+fill="#00543C"/>
+
+<polygon points="
+62,20 68,31 80,28 77,40
+88,46 77,52 80,64 68,61
+62,72 56,61 44,64 47,52
+36,46 47,40 44,28 56,31"
+fill="#00543C"/>
+
+</svg>
+
+SkolaAyat
+
+</a>
+
+<nav>
+
+<a href="/">Home</a>
+
+<a href="#resources">Resources</a>
+
+<a href="#dictionary">Dictionary</a>
+
+<a href="#methods">Research Methods</a>
+
+<a href="#quiz">Quizzes</a>
+
+<a href="/#contact">Contact</a>
+
+</nav>
+
+</div>
+
+</header>
+
+<main>
+
+<div class="hero">
+
+<div class="container">
+
+<div class="bismillah" lang="ar" dir="rtl">
+بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+</div>
+
+<h1>SkolaAyat Knowledge Hub</h1>
+
+<div class="motto">
+
+Faith · Knowledge · Justice · Service
+
+</div>
+
+<p>
+
+Free educational resources for students,
+researchers, educators and members of the public.
+
+</p>
+
+</div>
+</div>
+
+<section class="intro">
+
+<div class="container">
+
+<div class="label">Our Purpose</div>
+
+<h2>Beneficial Knowledge for Humanity</h2>
+
+<p>
+
+I established this Knowledge Hub with the
+intention of worshipping Allaah through the
+pursuit and dissemination of beneficial knowledge
+and service to humanity.
+
+</p>
+
+<p>
+
+My aim is to make knowledge accessible to
+everyone, regardless of their educational,
+social, geographical or economic circumstances,
+to the best of my ability and as Allaah guides me.
+
+</p>
+
+</div>
+
+</section>
+
+<section id="resources">
+
+<div class="container">
+
+<div class="label">Learning Resources</div>
+
+<h2>Explore the Knowledge Hub</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<div class="number">01</div>
+
+<h3>Sociology and Criminology</h3>
+
+<p>
+
+Explore major concepts, theories and debates
+concerning society, crime, justice and human
+behaviour.
+
+</p>
+
+<a href="#dictionary">Explore concepts →</a>
+
+</div>
+
+<div class="card">
+
+<div class="number">02</div>
+
+<h3>Research Methods</h3>
+
+<p>
+
+Learn how to formulate research questions,
+design studies, collect data and interpret
+research findings.
+
+</p>
+
+<a href="#methods">Start learning →</a>
+
+</div>
+
+<div class="card">
+
+<div class="number">03</div>
+
+<h3>Interactive Learning</h3>
+
+<p>
+
+Test your understanding of sociological
+and criminological concepts through
+interactive quizzes.
+
+</p>
+
+<a href="#quiz">Take a quiz →</a>
+
+</div>
+
+<div class="card">
+
+<div class="number">04</div>
+
+<h3>Law and Human Rights</h3>
+
+<p>
+
+Explore legal pluralism, social control,
+human dignity, equality and justice.
+
+</p>
+
+<a href="#law">Explore law and society →</a>
+
+</div>
+
+<div class="card">
+
+<div class="number">05</div>
+
+<h3>Technology and Society</h3>
+
+<p>
+
+Understand artificial intelligence,
+algorithmic governance, digital surveillance
+and the social consequences of technology.
+
+</p>
+
+<a href="#technology">Explore technology →</a>
+
+</div>
+
+<div class="card">
+
+<div class="number">06</div>
+
+<h3>Academic Publications</h3>
+
+<p>
+
+Explore my published research across
+sociology, criminology and related fields.
+
+</p>
+
+<a href="/#publications">View publications →</a>
+
+</div>
+
+</div>
+</div>
+
+</section>
+
+<!-- INTERACTIVE DICTIONARY -->
+
+<section id="dictionary" class="dictionary">
+
+<div class="container">
+
+<div class="label">Free Educational Dictionary</div>
+
+<h2>Explore Key Concepts</h2>
+
+<input type="search"
+class="search"
+id="conceptSearch"
+placeholder="Search a concept, scholar or topic..."
+aria-label="Search dictionary"
+oninput="searchConcepts()">
+
+<div id="concepts">
+
+<details class="concept">
+
+<summary>Sociology</summary>
+
+<p>
+
+Sociology is the systematic study of society,
+social relationships, institutions and patterns
+of human behaviour.
+
+</p>
+
+<p>
+
+<strong>Example:</strong>
+A sociologist may study why children from
+different social backgrounds experience
+different educational opportunities.
+
+</p>
+
+</details>
+
+<details class="concept">
+
+<summary>Criminology</summary>
+
+<p>
+
+Criminology is the study of crime,
+criminalization, victimization and societal
+responses to conduct defined as criminal.
+
+</p>
+
+<p>
+
+<strong>Example:</strong>
+A criminologist may examine why certain
+communities experience more intensive
+policing than others.
+
+</p>
+
+</details>
+
+<details class="concept">
+
+<summary>Social Stratification</summary>
+
+<p>
+
+Social stratification refers to the structured
+inequalities that place people in different
+social positions according to wealth,
+status, power and other characteristics.
+
+</p>
+
+<p>
+
+<strong>Related scholars:</strong>
+Karl Marx and Max Weber.
+
+</p>
+
+</details>
+
+<details class="concept">
+
+<summary>Intersectionality</summary>
+
+<p>
+
+Intersectionality explains how different
+forms of inequality interact to shape
+people's experiences.
+
+</p>
+
+<p>
+
+<strong>Related scholar:</strong>
+Kimberlé Crenshaw.
+
+</p>
+
+<p>
+
+<strong>Example:</strong>
+A Black Muslim woman may experience
+discrimination in ways that cannot be fully
+understood by examining race, religion or
+gender separately.
+
+</p>
+
+</details>
+
+<details class="concept">
+
+<summary>Disciplinary Power</summary>
+
+<p>
+
+A form of power that shapes people's behaviour
+through surveillance, examination, training
+and normalization.
+
+</p>
+
+<p>
+
+<strong>Related scholar:</strong>
+Michel Foucault.
+
+</p>
+
+</details>
+
+<details class="concept">
+
+<summary>Collective Action</summary>
+
+<p>
+
+Collective action occurs when people work
+together to pursue a shared objective.
+
+</p>
+
+<p>
+
+<strong>Example:</strong>
+Students organizing a peaceful protest
+against discrimination.
+
+</p>
+
+</details>
+
+<details class="concept" id="law">
+
+<summary>Legal Pluralism</summary>
+
+<p>
+
+Legal pluralism refers to the coexistence
+of multiple legal orders within the same
+social setting.
+
+</p>
+
+<p>
+
+<strong>Example:</strong>
+The coexistence of statutory, customary
+and Islamic legal traditions in Nigeria.
+
+</p>
+
+</details>
+
+<details class="concept">
+
+<summary>Social Control</summary>
+
+<p>
+
+Social control refers to the processes
+through which individuals, groups and
+institutions regulate behaviour and
+maintain social order.
+
+</p>
+
+</details>
+
+<details class="concept">
+
+<summary>Human Rights</summary>
+
+<p>
+
+Human rights are rights people possess
+by virtue of being human.
+
+</p>
+
+<p>
+
+They include rights relating to dignity,
+equality, liberty and protection from abuse.
+
+</p>
+
+</details>
+
+<details class="concept" id="technology">
+
+<summary>Algorithmic Governance</summary>
+
+<p>
+
+Algorithmic governance refers to the use
+of computational systems to inform,
+organize or automate decisions affecting
+individuals and society.
+
+</p>
+
+<p>
+
+<strong>Example:</strong>
+A government agency using an automated
+system to assess applications for
+public benefits.
+
+</p>
+
+</details>
+
+<details class="concept">
+
+<summary>Digital Surveillance</summary>
+
+<p>
+
+Digital surveillance involves monitoring
+people's activities through digital
+technologies and the collection of data.
+
+</p>
+
+</details>
+
+<details class="concept">
+
+<summary>Human Agency</summary>
+
+<p>
+
+Human agency refers to people's capacity
+to make choices and act within the social
+conditions in which they live.
+
+</p>
+
+</details>
+
+<!-- ADD MORE DICTIONARY ENTRIES HERE -->
+
+</div>
+
+<p id="noConcepts" hidden>
+No matching concepts found.
+</p>
+
+</div>
+
+</section>
+
+<!-- RESEARCH METHODS -->
+
+<section id="methods">
+
+<div class="container">
+
+<div class="label">Research Training</div>
+
+<h2>Research Methods</h2>
+
+<details>
+
+<summary>Qualitative Research</summary>
+
+<p>
+
+Qualitative research seeks to understand
+people's experiences, interpretations,
+relationships and social practices.
+
+</p>
+
+<p>
+
+Common methods include interviews,
+focus groups, observation and document
+analysis.
+
+</p>
+
+</details>
+
+<details>
+
+<summary>Quantitative Research</summary>
+
+<p>
+
+Quantitative research uses numerical
+data to examine patterns, relationships
+and differences between variables.
+
+</p>
+
+<p>
+
+Common approaches include structured
+surveys, experiments and statistical
+analysis of existing datasets.
+
+</p>
+
+</details>
+
+<details>
+
+<summary>Mixed Methods Research</summary>
+
+<p>
+
+Mixed methods research integrates
+qualitative and quantitative approaches
+within a single research project.
+
+</p>
+
+<p>
+
+A researcher may combine survey findings
+with interviews to understand both the
+extent of a problem and people's
+experiences of it.
+
+</p>
+
+</details>
+
+<details>
+
+<summary>Developing a Research Question</summary>
+
+<p>
+
+A good research question is clear,
+focused, researchable and relevant.
+
+</p>
+
+<p>
+
+<strong>Broad topic:</strong>
+Police use of force.
+
+</p>
+
+<p>
+
+<strong>Focused question:</strong>
+How do Black residents of Edmonton
+describe their experiences of police
+use of force?
+
+</p>
+
+</details>
+
+</div>
+
+</section>
+
+<!-- INTERACTIVE QUIZ -->
+
+<section id="quiz" class="dictionary">
+
+<div class="container">
+
+<div class="label">Test Your Knowledge</div>
+
+<h2>Interactive Quiz</h2>
+
+<div class="quiz">
+
+<p id="question"></p>
+
+<div id="answers"></div>
+
+<p id="feedback" aria-live="polite"></p>
+
+<p id="score"></p>
+
+<button id="next"
+onclick="nextQuestion()" hidden>
+Next Question →
+</button>
+
+<button onclick="restartQuiz()">
+Restart Quiz
+</button>
+
+</div>
+</div>
+
+</section>
+
+</main>
+
+<footer>
+
+<div class="container">
+
+<p>
+SkolaAyat · Faith · Knowledge · Justice · Service
+</p>
+
+<p>
+© <span id="year"></span>
+Ismail Ayatullah Nasirudeen
+</p>
+
+<p>
+<a href="/">Return to Academic Website</a>
+</p>
+
+<p>
+<a href="#top">Back to top ↑</a>
+</p>
+
+</div>
+
+</footer>
+
+<script>
+
+function searchConcepts(){
+
+const query=document.getElementById(
+"conceptSearch"
+).value.toLowerCase().trim();
+
+let matches=0;
+
+document.querySelectorAll(".concept")
+.forEach(function(concept){
+
+const visible=concept.textContent
+.toLowerCase().includes(query);
+
+concept.hidden=!visible;
+
+if(visible){
+matches++;
+}
+
+});
+
+document.getElementById("noConcepts")
+.hidden=matches>0;
+
+}
+
+function revealConcept(){
+
+const id=location.hash.slice(1);
+
+if(id==="law"||id==="technology"){
+
+document.getElementById(
+"conceptSearch"
+).value="";
+
+searchConcepts();
+
+const concept=document.getElementById(id);
+
+concept.open=true;
+concept.scrollIntoView();
+
+}
+
+}
+
+window.addEventListener(
+"hashchange",revealConcept
+);
+
+revealConcept();
+
+const questions=[
+
+{
+question:"Who developed the concept of intersectionality?",
+answers:[
+"Max Weber",
+"Kimberlé Crenshaw",
+"Michel Foucault"
+],
+correct:1,
+explanation:"Kimberlé Crenshaw introduced the term intersectionality in 1989."
+},
+
+{
+question:"Which scholar is associated with disciplinary power?",
+answers:[
+"Karl Marx",
+"Michel Foucault",
+"Émile Durkheim"
+],
+correct:1,
+explanation:"Michel Foucault examined disciplinary power in institutions such as prisons and schools."
+},
+
+{
+question:"What does legal pluralism mean?",
+answers:[
+"Several legal orders coexist",
+"Only state law exists",
+"There are no rules"
+],
+correct:0,
+explanation:"Legal pluralism describes the coexistence of multiple legal orders."
+},
+
+{
+question:"Which method is especially useful for exploring personal experiences?",
+answers:[
+"Statistical regression",
+"In-depth interviews",
+"Random number generation"
+],
+correct:1,
+explanation:"In-depth interviews allow participants to explain their experiences in their own words."
+},
+
+{
+question:"What is algorithmic governance?",
+answers:[
+"The complete rejection of technology",
+"The exclusive use of written laws",
+"The use of computational systems in decision-making"
+],
+correct:2,
+explanation:"Algorithmic governance involves using computational systems to inform or automate decisions."
+}
+
+];
+
+let current=0;
+let score=0;
+
+function loadQuestion(){
+
+const item=questions[current];
+
+document.getElementById("question")
+.textContent=(current+1)+". "+item.question;
+
+const answers=document.getElementById("answers");
+
+answers.innerHTML="";
+
+document.getElementById("feedback")
+.textContent="";
+
+document.getElementById("next")
+.hidden=true;
+
+document.getElementById("score")
+.textContent="Score: "+score+" / "+questions.length;
+
+item.answers.forEach(function(answer,index){
+
+const button=document.createElement("button");
+
+button.textContent=answer;
+
+button.addEventListener("click",function(){
+
+checkAnswer(index);
+
+});
+
+answers.appendChild(button);
+
+});
+
+}
+
+function checkAnswer(index){
+
+const item=questions[current];
+
+const correct=index===item.correct;
+
+if(correct){
+score++;
+}
+
+document.getElementById("feedback")
+.textContent=(correct?"Correct! ":"Incorrect. ")
++item.explanation;
+
+document.querySelectorAll("#answers button")
+.forEach(function(button){
+button.disabled=true;
+});
+
+document.getElementById("score")
+.textContent="Score: "+score+" / "+questions.length;
+
+document.getElementById("next")
+.hidden=false;
+
+}
+
+function nextQuestion(){
+
+current++;
+
+if(current<questions.length){
+
+loadQuestion();
+
+}else{
+
+document.getElementById("question")
+.textContent="Quiz completed!";
+
+document.getElementById("answers")
+.innerHTML="";
+
+document.getElementById("feedback")
+.textContent="Your final score is "
++score+" out of "+questions.length+".";
+
+document.getElementById("next")
+.hidden=true;
+
+}
+
+}
+
+function restartQuiz(){
+
+current=0;
+score=0;
+loadQuestion();
+
+}
+
+document.getElementById("year")
+.textContent=new Date().getFullYear();
+
+loadQuestion();
+
+</script>
+
+</body>
+</html>
