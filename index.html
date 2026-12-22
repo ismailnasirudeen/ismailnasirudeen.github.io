@@ -349,6 +349,116 @@ h3{font-size:14pt}
 .card{padding:8px;border:none}
 .article{display:block!important}
 }
+/* SKOLAAYAT NAVIGATION */
+
+nav{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:19px;
+flex-wrap:wrap;
+}
+
+.dropdown{
+position:relative;
+}
+
+.dropdown summary{
+list-style:none;
+cursor:pointer;
+font-family:Arial, sans-serif;
+font-size:14px;
+font-weight:600;
+color:#003D2B;
+padding:12px 0;
+white-space:nowrap;
+}
+
+.dropdown summary::-webkit-details-marker{
+display:none;
+}
+
+.dropdown summary::after{
+content:" ▾";
+font-size:12px;
+}
+
+.dropdown[open] summary::after{
+content:" ▴";
+}
+
+.dropdown-menu{
+position:absolute;
+top:100%;
+left:0;
+width:265px;
+background:#FFFFFF;
+border:1px solid #DDE5E1;
+border-top:3px solid #D4AF63;
+border-radius:5px;
+box-shadow:0 10px 30px rgba(0,0,0,.12);
+padding:8px 0;
+z-index:1000;
+}
+
+.dropdown-menu a{
+display:block;
+padding:11px 18px;
+font-size:14px;
+font-weight:normal;
+color:#003D2B;
+border-bottom:1px solid #F0F3F1;
+text-decoration:none;
+}
+
+.dropdown-menu a:last-child{
+border-bottom:none;
+}
+
+.dropdown-menu a:hover{
+background:#EEF6F1;
+color:#00543C;
+padding-left:23px;
+}
+
+nav .dropdown{
+border:none;
+padding:0;
+margin:0;
+}
+
+nav .dropdown summary{
+margin:0;
+}
+
+nav .dropdown:last-of-type .dropdown-menu{
+left:auto;
+right:0;
+}
+
+@media(max-width:950px){
+
+nav{
+gap:10px 17px;
+}
+
+.dropdown-menu{
+position:static;
+width:min(270px,80vw);
+margin:8px auto;
+text-align:left;
+}
+
+nav .dropdown[open]{
+width:100%;
+text-align:center;
+}
+
+header{
+position:relative;
+}
+
+}
 </style>
 </head>
 <body>
@@ -377,14 +487,143 @@ fill="#00543c"/>
 SkolaAyat
 </a>
 <nav>
-<a href="#about">About</a>
-<a href="#research">Research</a>
-<a href="#publications">Publications</a>
-<a href="#education">Education</a>
-<a href="#teaching">Teaching</a>
-<a href="#awards">Awards</a>
+
+<!-- ABOUT -->
+
+<details class="dropdown">
+
+<summary>About</summary>
+
+<div class="dropdown-menu">
+
+<a href="/#about">Biography</a>
+
+<a href="/#education">Education</a>
+
+<a href="/#awards">Awards and Honours</a>
+
+<a href="/#teaching">Academic Leadership</a>
+
+</div>
+
+</details>
+
+<!-- RESEARCH -->
+
+<details class="dropdown">
+
+<summary>Research</summary>
+
+<div class="dropdown-menu">
+
+<a href="/#research">Academic Research</a>
+
+<a href="/#research-interests">Research Interests</a>
+
+<!--
+<a href="/research/">Research in Plain Language</a>
+-->
+
+<!--
+<a href="/projects/">Research Projects</a>
+-->
+
+<!--
+<a href="/collaboration/">Research Collaboration</a>
+-->
+
+</div>
+
+</details>
+
+<!-- PUBLICATIONS -->
+
+<details class="dropdown">
+
+<summary>Publications</summary>
+
+<div class="dropdown-menu">
+
+<a href="/#publications">Academic Publications</a>
+
+<a href="https://scholar.google.com/citations?user=xUJy1DUAAAAJ"
+target="_blank" rel="noopener">
+Google Scholar
+</a>
+
+<a href="https://www.researchgate.net/profile/Ismail-Nasirudeen-2"
+target="_blank" rel="noopener">
+ResearchGate
+</a>
+
+<!--
+<a href="/repository/">Research Repository</a>
+-->
+
+</div>
+
+</details>
+
+<!-- TEACHING -->
+
+<a href="/#teaching">Teaching</a>
+
+<!-- KNOWLEDGE HUB -->
+
+<details class="dropdown">
+
+<summary>Knowledge Hub</summary>
+
+<div class="dropdown-menu">
+
+<a href="/knowledge/">Free Learning Resources</a>
+
+<!--
+<a href="/dictionary/">Sociological Dictionary</a>
+
+<a href="/methods/">Research Methods</a>
+
+<a href="/learning/">Interactive Learning</a>
+
+<a href="/opportunities/">Scholarships and Opportunities</a>
+
+<a href="/faith/">Faith, Knowledge and Society</a>
+-->
+
+</div>
+
+</details>
+
+<!-- BLOG -->
+
 <a href="/blog/">Blog</a>
-<a href="#contact">Contact</a>
+
+<!-- PUBLIC ENGAGEMENT -->
+
+<!--
+<details class="dropdown">
+
+<summary>Public Engagement</summary>
+
+<div class="dropdown-menu">
+
+<a href="/engagement/">Community Service</a>
+
+<a href="/mentorship/">Mentorship</a>
+
+<a href="/media/">Media and Interviews</a>
+
+<a href="/lectures/">Public Lectures</a>
+
+</div>
+
+</details>
+-->
+
+<!-- CONTACT -->
+
+<a href="/#contact">Contact</a>
+
 </nav>
 </div>
 </header>
@@ -538,11 +777,11 @@ Read my master's thesis ↗
 <!-- RESEARCH INTERESTS -->
 
 <div style="margin-top:45px;">
-
-<h3 style="font-size:30px; margin-bottom:15px;">
+<h3 id="research-interests"
+style="font-size:30px; margin-bottom:15px;
+scroll-margin-top:120px;">
 Research Interests
 </h3>
-
 <div class="rule" style="margin-bottom:22px;"></div>
 
 <p>
@@ -932,6 +1171,74 @@ sections.forEach((s,i)=>s.open=states[i]);
 document.getElementById("currentYear").textContent=
 new Date().getFullYear();
 </script>
+<script>
 
+const menus = document.querySelectorAll(
+"nav details.dropdown"
+);
+
+menus.forEach(function(menu){
+
+menu.addEventListener("toggle",function(){
+
+if(menu.open){
+
+menus.forEach(function(other){
+
+if(other !== menu){
+other.open = false;
+}
+
+});
+
+}
+
+});
+
+});
+
+document.addEventListener("click",function(event){
+
+menus.forEach(function(menu){
+
+if(!menu.contains(event.target)){
+menu.open = false;
+}
+
+});
+
+});
+
+document.querySelectorAll("nav a")
+.forEach(function(link){
+
+link.addEventListener("click",function(){
+
+menus.forEach(function(menu){
+menu.open = false;
+});
+
+});
+
+});
+
+document.addEventListener("keydown",function(event){
+
+if(event.key === "Escape"){
+
+menus.forEach(function(menu){
+
+if(menu.open){
+menu.open = false;
+menu.querySelector("summary").focus();
+}
+
+});
+
+}
+
+});
+
+</script>
 </body>
 </html>
