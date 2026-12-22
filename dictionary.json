@@ -1,4 +1,297 @@
-[
+[["Scott J. Shapiro", [
+["p","Full name: Scott Jonathan Shapiro."],
+["p","Intellectual tradition: Analytical jurisprudence and contemporary legal positivism."],
+["p","Major publication: Legality (2011)."],
+["h","Central question"],
+["p","What makes law possible, and how can legal institutions possess authority to create and change legal rules?"],
+["h","Central argument"],
+["p","Shapiro understands legal activity as a distinctive form of social planning. Human beings develop legal institutions to coordinate behaviour, resolve complex problems and organize cooperation across large societies."],
+["p","Legal officials participate in a shared system of planning that determines who can create, interpret, modify and enforce legal rules."],
+["h","Relationship with H. L. A. Hart"],
+["p","Hart explains legal systems through the union of primary and secondary rules. Shapiro develops an alternative account in which shared plans explain the organization and authority of legal institutions."],
+["h","Law and morality"],
+["p","Shapiro maintains that legal activity has a moral aim while defending the positivist position that the existence of law ultimately depends on social facts."],
+["p","An unjust legal system can therefore remain a legal system even when it fails to achieve its moral aim."],
+["h","Critical assessment"],
+["p","An important question is whether planning adequately distinguishes legal systems from other highly organized institutions, including corporations and criminal organizations."],
+["h","Sociological significance"],
+["p","Shapiro provides a framework for examining how institutions coordinate collective behaviour, distribute authority and manage disagreement."],
+["p","Connect with: Planning theory of law, Master plan, Circumstances of legality, Moral aim thesis, Legal positivism, Rule of recognition, Legality."]
+]],
+
+["Planning theory of law", [
+["p","Developer: Scott J. Shapiro."],
+["p","Major publication: Legality (2011)."],
+["p","Meaning: A theory that understands legal institutions and legal activity through the organization of social planning."],
+["h","Central argument"],
+["p","Societies face complex problems that individuals cannot reliably resolve through separate decisions. Law creates shared arrangements that coordinate conduct and allocate decision-making responsibilities."],
+["h","Example"],
+["p","A society needs rules governing road construction, driving licences, traffic offences and accident investigations. Legal institutions distribute these responsibilities among different authorities."],
+["h","Distinctive contribution"],
+["p","The theory explains how legal authority can arise through shared institutional arrangements without requiring an endless sequence of previously authorized lawmakers."],
+["h","Limitations"],
+["p","Planning also occurs outside legal institutions. The theory must therefore explain what distinguishes legal planning from ordinary organizational planning."],
+["p","Connect with: Scott J. Shapiro, Master plan, Legal positivism, Authority, Social order, Governance."]
+]],
+
+["Master plan", [
+["p","Developer: Scott J. Shapiro."],
+["p","Major publication: Legality (2011)."],
+["p","Meaning: The foundational shared plan through which legal officials organize the creation, modification and application of law."],
+["h","Central argument"],
+["p","A legal system requires arrangements identifying who possesses particular powers and how those powers may be exercised."],
+["h","Example"],
+["p","A constitutional arrangement may assign legislative responsibilities to parliament, interpretation to courts and implementation to executive institutions."],
+["p","The master plan can include practices and arrangements that extend beyond a written constitution."],
+["h","Relationship with Hart"],
+["p","Hart's rule of recognition identifies criteria of legal validity. Shapiro's master plan provides a broader account of the allocation and exercise of legal powers."],
+["p","Connect with: Planning theory of law, Rule of recognition, Constitutionalism, Legal validity, Authority."]
+]],
+
+["Circumstances of legality", [
+["p","Developer: Scott J. Shapiro."],
+["p","Major publication: Legality (2011)."],
+["p","Meaning: Social circumstances in which communities confront numerous, complex or contentious moral problems that ordinary forms of coordination cannot resolve adequately at reasonable cost or risk."],
+["h","Central argument"],
+["p","As societies become more complex, informal agreements and individual decisions may become insufficient for organizing collective life."],
+["h","Example"],
+["p","A community experiencing serious disagreements over land ownership, taxation, public safety and environmental protection may establish institutions to resolve these problems systematically."],
+["h","Sociological significance"],
+["p","The concept helps explain why legal institutions emerge and how institutional complexity relates to social coordination."],
+["p","Connect with: Scott J. Shapiro, Planning theory of law, Moral aim thesis, Social order, Division of labor."]
+]],
+
+["Moral aim thesis", [
+["p","Developer: Scott J. Shapiro."],
+["p","Major publication: Legality (2011)."],
+["p","Meaning: The argument that legal activity fundamentally aims to address the moral problems associated with the circumstances of legality."],
+["h","Important distinction"],
+["p","A legal institution may possess a moral purpose while producing deeply unjust outcomes."],
+["h","Example"],
+["p","A criminal justice system may be established to protect society while operating in ways that disproportionately harm marginalized communities."],
+["h","Critical question"],
+["p","How can the moral purpose attributed to legal activity be reconciled with legal systems deliberately organized around oppression?"],
+["p","Connect with: Scott J. Shapiro, Circumstances of legality, Legal positivism, Morality, Justice, Legitimacy."]
+]],
+
+["Imperative-attributive theory", [
+["p","Developer: Leon Petrażycki."],
+["p","Intellectual tradition: Psychological and sociological jurisprudence."],
+["p","Meaning: A theory explaining legal experience through the relationship between an obligation imposed on one person and an entitlement attributed to another."],
+["h","Imperative dimension"],
+["p","An individual experiences a duty to act or refrain from acting."],
+["h","Attributive dimension"],
+["p","Another individual is understood as entitled to demand the performance of that obligation."],
+["h","Example"],
+["p","If a person borrows money, the borrower experiences an obligation to repay it, while the lender is understood to possess a corresponding entitlement."],
+["h","Law and morality"],
+["p","Petrażycki distinguishes legal experiences involving attributed claims from purely moral obligations that may be experienced without attributing an enforceable claim to another person."],
+["h","Sociological significance"],
+["p","The theory expands the study of law beyond legislation and courts to include everyday experiences of rights and obligations."],
+["p","Connect with: Intuitive law, Rights, Duties and obligations, Legal consciousness, Sociology of law."]
+]],
+
+["Intuitive law", [
+["p","Developer: Leon Petrażycki."],
+["p","Meaning: Legal experiences arising from a person's own understanding of rights and obligations independently of an appeal to an external authoritative source."],
+["h","Central distinction"],
+["p","Petrażycki contrasts intuitive law with positive law, in which legal experiences refer to external normative facts such as legislation, customs or authoritative decisions."],
+["h","Example"],
+["p","A worker may believe that an employer owes fair compensation even when the worker cannot identify a specific legal rule supporting that belief."],
+["h","Significance"],
+["p","Intuitive law helps explain why individuals sometimes experience official legal arrangements as unjust and demand reform."],
+["p","Connect with: Imperative-attributive theory, Legal consciousness, Living law, Legal pluralism, Justice."]
+]],
+
+["Legal validity", [
+["p","Major scholars: Hans Kelsen, H. L. A. Hart, Joseph Raz and Scott J. Shapiro."],
+["p","Meaning: The status of a rule as a recognized component of a legal system according to the relevant criteria of that system."],
+["h","Hans Kelsen"],
+["p","The validity of a legal norm is explained through its authorization by a higher norm within a normative hierarchy."],
+["h","H. L. A. Hart"],
+["p","Legal validity is assessed through criteria established by the rule of recognition accepted by officials."],
+["h","Scott J. Shapiro"],
+["p","Legal validity is explained within a system of shared plans governing legal authority and institutional decision-making."],
+["h","Important distinction"],
+["p","Legal validity concerns whether a rule belongs to a legal system. Moral legitimacy concerns whether its authority or content is justified."],
+["p","Connect with: Legal positivism, Rule of recognition, Fundamental norm, Legitimacy, Legality."]
+]],
+
+["Fundamental norm", [
+["p","Alternative name: Grundnorm or basic norm."],
+["p","Developer: Hans Kelsen."],
+["p","Major publication: Pure Theory of Law."],
+["p","Meaning: A presupposed foundational norm that makes it possible to understand the validity of a legal order as a unified normative system."],
+["h","Central argument"],
+["p","An ordinary legal rule receives its validity from a higher legal rule. The fundamental norm provides the theoretical starting point for interpreting this hierarchy."],
+["h","Example"],
+["p","A regulation may derive authority from legislation, while legislation derives authority from a constitution. Kelsen asks what ultimately permits the constitution to be understood as legally binding."],
+["h","Important clarification"],
+["p","The fundamental norm is a theoretical presupposition. It is distinct from the written constitution itself."],
+["p","Connect with: Legal validity, Legal positivism, Constitutionalism, Rule of recognition, Master plan."]
+]],
+
+["Law as integrity", [
+["p","Developer: Ronald Dworkin."],
+["p","Major publication: Law's Empire (1986)."],
+["p","Meaning: An interpretive theory according to which legal decisions should present the community's legal practices as expressing a coherent set of principles."],
+["h","Fit"],
+["p","An interpretation must adequately account for relevant legislation, precedents and institutional history."],
+["h","Justification"],
+["p","Among interpretations that adequately fit existing practice, judges should seek the interpretation that offers the strongest moral justification."],
+["h","Example"],
+["p","A judge deciding a new equality dispute considers earlier judicial decisions and the principles of fairness and equal concern that best justify them."],
+["h","Debate"],
+["p","Legal positivists question whether moral interpretation is necessarily involved in determining the existence and content of law."],
+["p","Connect with: Interpretivism, Legal positivism, Justice, Judicial review, Legal indeterminacy."]
+]],
+
+["Interest theory of rights", [
+["p","Major scholars: Joseph Raz and Neil MacCormick."],
+["p","Meaning: A theory explaining rights through the protection of sufficiently important interests that justify imposing duties on others."],
+["h","Example"],
+["p","A child's interest in adequate care may justify duties on parents and public institutions even though the child cannot independently exercise legal powers."],
+["h","Relationship with will theory"],
+["p","Will theory emphasizes the right-holder's control over another person's duties. Interest theory emphasizes the interests protected by those duties."],
+["h","Strength"],
+["p","The theory helps explain the rights of infants and individuals who cannot independently exercise legal choices."],
+["h","Criticism"],
+["p","An important challenge is identifying which interests are sufficiently important to generate rights and corresponding obligations."],
+["p","Connect with: Will theory of rights, Rights, Human rights, Duties and obligations, Human dignity."]
+]],
+
+["Differential association theory", [
+["p","Developer: Edwin H. Sutherland."],
+["p","Meaning: A criminological theory explaining how criminal behaviour is learned through social interaction."],
+["h","Central argument"],
+["p","Individuals learn techniques, motivations, attitudes and interpretations that may encourage or discourage violations of law."],
+["h","Example"],
+["p","A young person repeatedly interacting with peers who justify theft may gradually learn both the techniques of theft and arguments supporting it."],
+["h","Important clarification"],
+["p","Association with people who offend does not automatically produce criminal behaviour. The balance and characteristics of learned definitions are central to the theory."],
+["h","Criticism"],
+["p","Researchers face difficulties measuring learned definitions and separating peer influence from the tendency to choose similar friends."],
+["p","Connect with: Criminology, Deviance, Socialization, Social control, Criminalization."]
+]],
+
+["Strain theory", [
+["p","Developer: Robert K. Merton."],
+["p","Major publication: Social Structure and Anomie (1938)."],
+["p","Meaning: A theory explaining how tensions between culturally valued goals and unequal access to legitimate opportunities can generate adaptations associated with deviance."],
+["h","Five modes of adaptation"],
+["p","Conformity: Accepting established goals and legitimate means."],
+["p","Innovation: Accepting established goals while using unauthorized means."],
+["p","Ritualism: Reducing commitment to established goals while continuing to follow institutional rules."],
+["p","Retreatism: Rejecting established goals and institutional means."],
+["p","Rebellion: Seeking to replace existing goals and means with alternative arrangements."],
+["h","Example"],
+["p","A society may celebrate financial success while denying large groups access to education and employment."],
+["h","Criticism"],
+["p","The theory has difficulty explaining all forms of offending, particularly conduct unrelated to conventional achievement goals."],
+["p","Connect with: Anomie, Deviance, Social stratification, Economic inequality, Criminology."]
+]],
+
+["Social bond theory", [
+["p","Developer: Travis Hirschi."],
+["p","Major publication: Causes of Delinquency (1969)."],
+["p","Meaning: A control theory explaining how social bonds may discourage individuals from engaging in delinquency."],
+["h","Four elements"],
+["p","Attachment: Emotional connections to significant others."],
+["p","Commitment: Investment in conventional goals and future opportunities."],
+["p","Involvement: Participation in conventional activities."],
+["p","Belief: Acceptance of the legitimacy of conventional rules."],
+["h","Example"],
+["p","A student with supportive relationships, educational ambitions and meaningful activities may have strong incentives to avoid delinquency."],
+["h","Criticism"],
+["p","Strong relationships can also exist within groups that encourage offending. The content of social relationships therefore matters."],
+["p","Connect with: Social control, Socialization, Deviance, Criminology, Youth justice."]
+]],
+
+["Police use of force", [
+["p","Meaning: The exercise of physical coercion or other force by police officers in the performance of their duties."],
+["h","Central sociological questions"],
+["p","Who experiences police force, under what circumstances, and how do institutional practices and social inequalities shape those encounters?"],
+["h","Important considerations"],
+["p","Legality: Whether the use of force has an applicable legal basis."],
+["p","Necessity: Whether force is required to pursue a legitimate objective."],
+["p","Proportionality: Whether the degree of force is justified by the circumstances."],
+["p","Accountability: Whether the encounter is documented, reviewed and subject to appropriate oversight."],
+["h","Research significance"],
+["p","Researchers examine racial disparities, organizational culture, officer discretion, situational circumstances and the consequences of force for public trust."],
+["p","Connect with: Procedural justice, Legitimacy, Institutional racism, Coercion, Social control, Anti-Black racism."]
+]],
+
+["Youth justice", [
+["p","Meaning: The institutions, principles and practices through which societies respond to alleged or established offending by young people."],
+["h","Central concerns"],
+["p","Developmental maturity, accountability, rehabilitation, reintegration, prevention and protection of children's rights."],
+["h","Example"],
+["p","A young person accused of a minor offence may be considered for a diversion programme that addresses harm and supports reintegration."],
+["h","Sociological significance"],
+["p","Youth justice research examines how poverty, family relationships, schooling, racialization and institutional decisions influence encounters with justice systems."],
+["h","Critical debate"],
+["p","How can societies respond meaningfully to harm without unnecessarily criminalizing young people or undermining their future opportunities?"],
+["p","Connect with: Criminology, Social bond theory, Restorative justice, Criminalization, Labeling theory."]
+]],
+
+["Anti-Black racism", [
+["p","Meaning: Historically rooted and contemporary forms of prejudice, discrimination and institutional inequality directed against Black people."],
+["h","Historical foundations"],
+["p","The concept draws attention to the continuing consequences of slavery, colonialism, segregation and racial hierarchies."],
+["h","Institutional dimensions"],
+["p","Anti-Black racism may operate through education, employment, housing, healthcare, policing and criminal justice institutions."],
+["h","Research example"],
+["p","Researchers may examine whether Black communities experience disproportionate police stops or force and investigate the mechanisms producing observed disparities."],
+["h","Intersectional dimension"],
+["p","Experiences of anti-Black racism may interact with religion, gender, class, nationality and immigration status."],
+["p","Connect with: Racism, Institutional racism, Intersectionality, Racialization, Islamophobia, Police use of force."]
+]],
+
+["Islamophobia", [
+["p","Meaning: Prejudice, hostility, discrimination or exclusion directed at Muslims or people perceived to be Muslim."],
+["h","Individual dimension"],
+["p","Hostile attitudes, harassment and discriminatory behaviour toward individuals."],
+["h","Institutional dimension"],
+["p","Policies and organizational practices may disproportionately exclude or disadvantage Muslim communities."],
+["h","Sociological dimension"],
+["p","Researchers examine how racialization, media representation, security policies and political narratives construct Muslims as threatening or fundamentally different."],
+["h","Intersectionality"],
+["p","Black Muslims may experience anti-Black racism and Islamophobia simultaneously, producing experiences that cannot always be understood through either category independently."],
+["h","Important distinction"],
+["p","Critical examination of religious ideas should be distinguished from prejudice and discrimination against people because of their actual or perceived religious identity."],
+["p","Connect with: Anti-Black racism, Intersectionality, Religion, Racialization, Orientalism, Securitization."]
+]],
+
+["Protest policing", [
+["p","Major scholars: Donatella della Porta and Herbert Reiter."],
+["p","Major publication: Policing Protest (1998)."],
+["p","Meaning: The strategies, practices and institutional arrangements through which authorities monitor, facilitate, regulate or suppress collective demonstrations."],
+["h","Common approaches"],
+["p","Negotiated management: Communication and coordination between police and protest organizers."],
+["p","Escalated force: Reliance on coercive interventions and force to control demonstrations."],
+["p","Strategic incapacitation: Selective surveillance, spatial restrictions and preventive interventions directed at perceived threats."],
+["h","Research questions"],
+["p","How do police responses vary according to protesters' identities, political demands, organizational strategies and public perceptions?"],
+["h","Example"],
+["p","A researcher may examine how university authorities and police respond to student encampments and how these interventions influence subsequent mobilization."],
+["p","Connect with: Social movements, Political repression, Collective action, Surveillance, Resistance, Police use of force."]
+]],
+
+["Algorithmic bias", [
+["p","Meaning: Systematic patterns within computational systems that produce or reproduce distorted or unfair outcomes."],
+["h","Sources of bias"],
+["p","Historical bias: Existing inequalities are reflected in training data."],
+["p","Representation bias: Particular populations are inadequately represented."],
+["p","Measurement bias: Variables fail to capture the characteristics they are intended to measure."],
+["p","Deployment bias: A system is used in circumstances for which it is unsuitable."],
+["h","Example"],
+["p","A predictive policing system trained primarily on historical arrest records may direct additional police resources toward heavily policed communities, reinforcing existing patterns of enforcement."],
+["h","Sociological significance"],
+["p","Algorithmic systems can reproduce institutional inequalities while making the decisions responsible for those inequalities more difficult to identify and challenge."],
+["h","Critical question"],
+["p","Who determines what an algorithm should optimize, who benefits from its decisions and who bears the consequences of its errors?"],
+["p","Connect with: Algorithmic governance, Digital surveillance, Human agency, Institutional racism, Technology and law."]
+]],
 ["Absolute rights", [["p", "Intellectual foundation: International human rights law."], ["p", "Meaning: Rights that cannot be lawfully restricted or balanced against competing interests within their applicable legal framework."], ["p", "For example, the prohibition of torture under international human rights law is absolute. A government"], ["p", "cannot justify torture simply by arguing that national security requires it."], ["h", "Important distinctions"], ["t", [["Concept", "Meaning"], ["Absolute right", "A right that does not permit justification of interference through ordinary balancing."], ["Qualified right", "A right that may be restricted under specified legal conditions."], ["Non-derogable right", "A right from which a state cannot derogate under the relevant emergency provisions."]]], ["p", "Absolute rights and non-derogable rights are closely related but not necessarily identical."], ["p", "Connect with: State of exception, securitization, proportionality, jus cogens, emergency powers."]]],
 ["Access to justice", [["p", "Major scholars: Mauro Cappelletti, Bryant Garth, Marc Galanter, Deborah Rhode."], ["p", "Important publication: Cappelletti and Garth’s Access to Justice project (1978–1979)."], ["p", "Meaning: The actual ability of people to understand their rights, make claims, participate in legal processes, and obtain meaningful remedies."], ["p", "Access to justice is not simply the existence of courts."], ["p", "A country may have excellent courts and constitutional protections, but poor people may be unable to use them because of legal fees, language barriers, geographical distance, fear, or lack of legal"], ["p", "knowledge."], ["h", "Cappelletti and Garth’s three waves of access to justice reform"], ["t", [["Wave", "Main concern"], ["First wave", "Legal aid for people who cannot afford lawyers."], ["Second wave", "Representation of collective and diffuse interests, such as consumer and environmental interests."], ["Third wave", "Broader institutional reforms, simplified procedures, alternative dispute resolution, and improved accessibility."]]], ["h", "Intellectual connection"], ["p", "Galanter explains why powerful actors enjoy advantages within legal institutions. Epp explains why rights enforcement requires organizational support. Sen explains why formal opportunities are insufficient when people lack the actual capacity to use them."], ["p", "Together, these scholars demonstrate that access to justice is both a legal and a social problem."]]],
 ["Accumulation by dispossession", [["p", "Developer: David Harvey."], ["p", "Major publication: The New Imperialism (2003)."], ["p", "Intellectual foundation: Karl Marx’s concept of primitive accumulation."], ["p", "Meaning: The accumulation of wealth through taking control of resources, property, or assets previously belonging to other people or communities."], ["p", "Harvey argues that capitalism expands not only through producing and selling goods but also through acquiring existing resources."], ["p", "Examples include the privatization of public resources, appropriation of communal land, and displacement of communities for commercial development."], ["p", "Community possesses land and resources"], ["p", "Legal, political, or economic arrangements transfer control"], ["p", "Accumulation"], ["p", "Dispossession"], ["p", "New owners gain assets and wealth"], ["p", "Previous holders lose access or control"], ["h", "Marx versus Harvey"], ["t", [["Marx: Primitive accumulation", "Harvey: Accumulation by dispossession"], ["Examines historical processes separating producers from their means of production.", "Emphasizes the continuing importance of dispossession within contemporary capitalism."], ["Explains important conditions for the emergence of capitalist production.", "Explains how appropriation continues to support capitalist expansion."]]], ["p", "Criticism: Not every privatization, property transfer, or commercial development necessarily constitutes dispossession. The researcher must establish the mechanisms, power relationships, and consequences involved."], ["p", "Connect with: Capitalism, colonialism, settler colonialism, neoliberalism, exploitation, dependency theory, Indigenous land rights."]]],
