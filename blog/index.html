@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+<title>Justice and Society | Ismail Ayatullah Nasirudeen</title>
+<meta name="description"
+content="Justice and Society is the personal blog of Ismail Ayatullah Nasirudeen. Here, Ismail explores justice, faith, inequality, law, criminology, politics, technology and human flourishing.">
+<meta name="author"
+content="Ismail Ayatullah Nasirudeen">
+<link rel="canonical"
+href="https://ismailnasirudeen.github.io/blog/">
+<style>
+:root{
+--emerald:#003D2B;
+--green:#00543C;
+--navy:#102C44;
+--gold:#D4AF63;
+--ivory:#FAF9F5;
+--white:#FFFFFF;
+--text:#263B43;
+--border:#DDE5E1;
+}
+*{
+box-sizing:border-box;
+margin:0;
+padding:0;
+}
+html{
+scroll-behavior:smooth;
+}
+body{
+font-family:Arial,Helvetica,sans-serif;
+background:var(--ivory);
+color:var(--text);
+line-height:1.8;
+font-size:16px;
+}
+.container{
+width:88%;
+max-width:1160px;
+margin:auto;
+}
+a{
+color:var(--green);
+text-decoration:none;
+}
+a:hover{
+text-decoration:underline;
+}
+header{
+background:white;
+border-bottom:1px solid var(--border);
+}
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+min-height:82px;
+gap:20px;
+}
+.logo{
+display:flex;
+align-items:center;
+gap:12px;
+font-family:Georgia,serif;
+font-size:27px;
+font-weight:bold;
+color:var(--green);
+}
+nav{
+display:flex;
+align-items:center;
+gap:23px;
+flex-wrap:wrap;
+}
+nav a{
+font-size:14px;
+font-weight:600;
+color:var(--emerald);
+}
+.active{
+border-bottom:3px solid var(--gold);
+padding-bottom:5px;
+}
+.hero{
+background:linear-gradient(
+120deg,#102C44,#003D2B);
+color:white;
+text-align:center;
+position:relative;
+overflow:hidden;
+border-bottom:4px solid var(--gold);
+}
+.pattern{
+position:absolute;
+inset:0;
+width:100%;
+height:100%;
+opacity:.08;
+pointer-events:none;
+}
+.hero-content{
+position:relative;
+padding:75px 20px;
+}
+.bismillah{
+font-family:"Traditional Arabic",serif;
+font-size:32px;
+color:var(--gold);
+margin-bottom:25px;
+}
+.author{
+letter-spacing:3px;
+font-size:12px;
+text-transform:uppercase;
+color:#D9E8E0;
+}
+h1,h2,h3{
+font-family:Georgia,serif;
+font-weight:normal;
+line-height:1.25;
+}
+h1{
+font-size:clamp(45px,7vw,85px);
+margin:15px 0;
+letter-spacing:-2px;
+}
+.tagline{
+font-family:Georgia,serif;
+font-style:italic;
+font-size:22px;
+color:#F1E4C5;
+}
+.gold-line{
+width:90px;
+height:2px;
+background:var(--gold);
+margin:30px auto;
+}
+.verse{
+max-width:730px;
+margin:auto;
+font-family:Georgia,serif;
+font-size:19px;
+line-height:1.8;
+color:white;
+}
+.reference{
+display:block;
+margin-top:10px;
+font-size:14px;
+color:var(--gold);
+}
+.mission{
+background:white;
+padding:60px 0;
+text-align:center;
+border-bottom:1px solid var(--border);
+}
+.mission-inner{
+max-width:850px;
+margin:auto;
+}
+.label{
+font-size:12px;
+font-weight:bold;
+letter-spacing:2.5px;
+text-transform:uppercase;
+color:var(--green);
+margin-bottom:15px;
+}
+h2{
+font-size:38px;
+color:var(--navy);
+margin-bottom:20px;
+}
+.mission p{
+font-family:Georgia,serif;
+font-size:19px;
+line-height:1.9;
+margin-bottom:18px;
+}
+.blog-area{
+padding:65px 0;
+}
+
+.layout{
+display:grid;
+grid-template-columns:2fr 1fr;
+gap:50px;
+}
+
+.search{
+width:100%;
+padding:15px;
+font-size:16px;
+border:1px solid #BCCBC5;
+border-radius:5px;
+margin-bottom:25px;
+background:white;
+}
+
+.article{
+background:white;
+padding:30px;
+border:1px solid var(--border);
+border-left:4px solid var(--green);
+border-radius:5px;
+margin-bottom:25px;
+overflow-wrap:anywhere;
+}
+
+.article h3{
+font-size:28px;
+color:var(--navy);
+margin:12px 0;
+}
+
+.article p{
+margin:15px 0;
+}
+
+.category{
+font-size:12px;
+text-transform:uppercase;
+font-weight:bold;
+letter-spacing:1.4px;
+color:var(--green);
+}
+
+.date{
+font-size:14px;
+color:#61726C;
+}
+
+summary{
+cursor:pointer;
+color:var(--green);
+font-weight:bold;
+margin-top:18px;
+}
+
+.article-body{
+font-family:Georgia,serif;
+font-size:18px;
+line-height:1.9;
+padding-top:10px;
+}
+
+.sidebar{
+background:white;
+padding:27px;
+border-top:4px solid var(--gold);
+margin-bottom:25px;
+}
+
+.sidebar h3{
+font-size:24px;
+color:var(--navy);
+margin-bottom:18px;
+}
+
+.sidebar p{
+font-size:15px;
+margin-bottom:15px;
+}
+
+.topic{
+display:block;
+width:100%;
+background:none;
+border:none;
+border-bottom:1px solid var(--border);
+text-align:left;
+padding:12px 0;
+color:var(--green);
+font-size:15px;
+cursor:pointer;
+}
+
+.topic:hover{
+color:var(--navy);
+font-weight:bold;
+}
+
+.topic.selected{
+font-weight:bold;
+color:var(--navy);
+}
+
+.profile-photo{
+width:105px;
+height:105px;
+object-fit:cover;
+border-radius:50%;
+border:3px solid var(--gold);
+margin-bottom:15px;
+}
+
+footer{
+background:var(--navy);
+color:white;
+padding:45px 0;
+border-top:3px solid var(--gold);
+text-align:center;
+}
+
+footer a{
+color:#F1D99F;
+}
+
+footer p{
+margin:10px 0;
+font-size:14px;
+}
+
+#noResults{
+padding:20px;
+background:white;
+margin-bottom:20px;
+}
+
+@media(max-width:950px){
+
+.navbar{
+flex-direction:column;
+padding:18px 0;
+}
+
+nav{
+justify-content:center;
+gap:12px 18px;
+}
+
+.layout{
+grid-template-columns:1fr;
+gap:25px;
+}
+
+}
+
+@media(max-width:600px){
+
+.container{
+width:90%;
+}
+
+.hero-content{
+padding:50px 10px;
+}
+
+h1{
+font-size:46px;
+}
+
+h2{
+font-size:32px;
+}
+
+.tagline{
+font-size:19px;
+}
+
+.bismillah{
+font-size:26px;
+}
+
+.article{
+padding:20px;
+}
+
+.article h3{
+font-size:24px;
+}
+
+.mission p{
+font-size:17px;
+}
+
+nav a{
+font-size:13px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header id="top">
+<div class="container navbar">
+
+<a class="logo" href="/">
+
+<svg width="46" height="46"
+viewBox="0 0 100 100"
+xmlns="http://www.w3.org/2000/svg">
+
+<path d="M55 5
+A45 45 0 1 0 95 55
+A37 37 0 1 1 55 5Z"
+fill="#00543c"/>
+
+<polygon points="
+62,20 68,31 80,28 77,40
+88,46 77,52 80,64 68,61
+62,72 56,61 44,64 47,52
+36,46 47,40 44,28 56,31"
+fill="#00543c"/>
+
+</svg>
+
+SkolaAyat
+
+</a>
+
+<nav>
+<a href="/#about">About</a>
+<a href="/#research">Research</a>
+<a href="/#publications">Publications</a>
+<a href="/#education">Education</a>
+<a href="/#teaching">Teaching</a>
+<a href="/#awards">Awards</a>
+<a href="/blog/" class="active">Blog</a>
+<a href="/#contact">Contact</a>
+</nav>
+
+</div>
+</header>
+
+<main>
+
+<div class="hero">
+
+<svg class="pattern" aria-hidden="true">
+<defs>
+<pattern id="islamic" width="110" height="110"
+patternUnits="userSpaceOnUse">
+
+<g fill="none" stroke="#FFFFFF" stroke-width="1">
+
+<path d="M55 0L71 39 110 55 71 71
+55 110 39 71 0 55 39 39Z"/>
+
+<path d="M0 0L39 16 55 55 71 16
+110 0 94 39 55 55 94 71
+110 110 71 94 55 55 39 94
+0 110 16 71 55 55 16 39Z"/>
+
+<path d="M0 55L55 0 110 55 55 110Z"/>
+
+</g>
+</pattern>
+</defs>
+
+<rect width="100%" height="100%"
+fill="url(#islamic)"/>
+
+</svg>
+
+<div class="container hero-content">
+
+<div class="bismillah" lang="ar" dir="rtl">
+بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+</div>
+
+<div class="author">
+A Personal Blog by Ismail Ayatullah Nasirudeen
+</div>
+
+<h1>Justice and Society</h1>
+
+<p class="tagline">
+Knowledge in the service of truth, justice and humanity.
+</p>
+
+<div class="gold-line"></div>
+
+<div class="verse">
+
+<p>
+“O you who have believed, be persistently
+standing firm in justice, witnesses for Allah,
+even if it be against yourselves or parents
+and relatives.”
+</p>
+
+<a class="reference"
+href="https://quran.com/4/135"
+target="_blank" rel="noopener noreferrer">
+
+Qur’an 4:135 · Excerpt
+
+</a>
+
+</div>
+</div>
+</div>
+
+<!-- PURPOSE OF THE BLOG -->
+
+<section class="mission">
+
+<div class="container mission-inner">
+
+<div class="label">Purpose</div>
+
+<h2>Why Justice and Society?</h2>
+
+<p>
+I established this platform with the intention
+of worshipping Allaah through the pursuit and
+dissemination of beneficial knowledge, research,
+and public service.
+</p>
+
+<p>
+Through my writings, I seek to advance justice,
+challenge oppression, encourage critical reflection,
+and contribute to human flourishing, to the best
+of my ability and as Allaah guides me.
+</p>
+
+<p>
+My hope is that the knowledge shared here will
+benefit humanity, inspire meaningful action,
+and constitute a lasting source of goodness
+in this life and the Hereafter.
+</p>
+
+</div>
+</section>
+
+<!-- BLOG ARTICLES -->
+
+<section class="blog-area">
+
+<div class="container layout">
+
+<div>
+
+<div class="label">Public Commentary</div>
+
+<h2>Latest Articles</h2>
+
+<input
+type="search"
+class="search"
+id="search"
+placeholder="Search articles..."
+aria-label="Search articles"
+oninput="filterArticles()">
+
+<div id="articles">
+
+<!-- ADD NEW ARTICLES BELOW THIS LINE -->
+
+<article class="article"
+data-category="Personal Reflections">
+
+<div class="category">
+Personal Reflections
+</div>
+
+<h3>Welcome to Justice and Society</h3>
+
+<div class="date">
+Ismail Ayatullah Nasirudeen
+</div>
+
+<p>
+A platform for reflection, research and public
+engagement on matters affecting our collective
+well-being.
+</p>
+
+<details>
+
+<summary>Read more</summary>
+
+<div class="article-body">
+
+<p>
+In the name of Allaah, the Most Compassionate,
+the Most Merciful.
+</p>
+
+<p>
+I welcome you to Justice and Society, a platform
+through which I intend to share my thoughts,
+research and reflections on issues that affect
+our lives as individuals, communities and societies.
+</p>
+
+<p>
+I am particularly interested in how knowledge
+can help us understand injustice, address
+inequality, protect human dignity and improve
+the conditions under which people live.
+</p>
+
+<p>
+I also hope to make academic knowledge accessible
+to people beyond the university, including those
+whose experiences are central to the questions
+we investigate as researchers.
+</p>
+
+<p>
+I pray that Allaah grants me sincerity in intention,
+soundness in judgement, humility in the pursuit of
+knowledge, and the ability to serve humanity in
+ways that are pleasing to Him. Aameen.
+</p>
+
+</div>
+</details>
+</article>
+
+<!-- END OF ARTICLES -->
+
+</div>
+
+<p id="noResults" hidden>
+No articles found in this category.
+</p>
+
+</div>
+
+<aside>
+
+<div class="sidebar">
+
+<img
+class="profile-photo"
+src="https://www.ualberta.ca/en/sociology/media-library/people/grad-2026/nasirudeen-ismail-photo.jpg"
+alt="Ismail Ayatullah Nasirudeen"
+referrerpolicy="no-referrer">
+
+<h3>About the Author</h3>
+
+<p>
+Ismail Ayatullah Nasirudeen is a doctoral
+student in Sociology at the University of Alberta,
+Canada, with research interests spanning sociology,
+criminology, law, inequality, collective action,
+social theory and artificial intelligence.
+</p>
+
+<a href="/#about">Read full biography →</a>
+
+</div>
+
+<div class="sidebar">
+
+<h3>Explore by Topic</h3>
+
+<button class="topic selected"
+onclick="selectTopic(this,'All')">
+All Articles
+</button>
+
+<button class="topic"
+onclick="selectTopic(this,'Crime and Justice')">
+Crime and Justice
+</button>
+
+<button class="topic"
+onclick="selectTopic(this,'Society and Inequality')">
+Society and Inequality
+</button>
+
+<button class="topic"
+onclick="selectTopic(this,'Law and Human Rights')">
+Law and Human Rights
+</button>
+
+<button class="topic"
+onclick="selectTopic(this,'Politics and Collective Action')">
+Politics and Collective Action
+</button>
+
+<button class="topic"
+onclick="selectTopic(this,'Faith, Ethics and Society')">
+Faith, Ethics and Society
+</button>
+
+<button class="topic"
+onclick="selectTopic(this,'Technology and Society')">
+Technology and Society
+</button>
+
+<button class="topic"
+onclick="selectTopic(this,'Personal Reflections')">
+Personal Reflections
+</button>
+
+</div>
+
+<div class="sidebar">
+
+<h3>Connect with Me</h3>
+
+<p>
+For questions, feedback, research collaboration
+or public engagement:
+</p>
+
+<a href="mailto:nasirude@ualberta.ca">
+nasirude@ualberta.ca
+</a>
+
+</div>
+
+</aside>
+
+</div>
+</section>
+
+</main>
+
+<footer>
+
+<div class="container">
+
+<p>
+<a href="/">Return to Academic Website</a>
+</p>
+
+<p>
+© <span id="year"></span>
+Ismail Ayatullah Nasirudeen
+</p>
+
+<p>
+The views expressed on this blog are my own
+and do not necessarily reflect those of my
+affiliated institutions.
+</p>
+
+<a href="#top">Back to top ↑</a>
+
+</div>
+
+</footer>
+
+<script>
+
+let currentTopic="All";
+
+function selectTopic(button,topic){
+
+currentTopic=topic;
+
+document.querySelectorAll(".topic")
+.forEach(function(item){
+item.classList.remove("selected");
+});
+
+button.classList.add("selected");
+
+filterArticles();
+
+}
+
+function filterArticles(){
+
+const search=document.getElementById("search")
+.value.toLowerCase().trim();
+
+let count=0;
+
+document.querySelectorAll(".article")
+.forEach(function(article){
+
+const matchesSearch=
+article.textContent.toLowerCase().includes(search);
+
+const matchesTopic=
+currentTopic==="All"||
+article.dataset.category===currentTopic;
+
+article.hidden=!(matchesSearch&&matchesTopic);
+
+if(!article.hidden){
+count++;
+}
+
+});
+
+document.getElementById("noResults")
+.hidden=count!==0;
+
+}
+
+document.getElementById("year")
+.textContent=new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
